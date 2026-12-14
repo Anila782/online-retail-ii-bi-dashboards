@@ -21,7 +21,6 @@ Business Analytics project on the [UCI Online Retail II](https://archive.ics.uci
 | `Preprocessing_Walkthrough.ipynb` | The 18 cleaning steps, one per cell, with explanations and saved outputs |
 | `scripts/` | The full pipeline, numbered in run order (download, profile, clean, validate, build dashboards) |
 | `powerbi/` | DAX measures and Power Query (M) code as readable text |
-| `tableau/RetailAnalytics.twbx` | The Tableau workbook with the data packaged inside; opens in Tableau Desktop or Tableau Public |
 | `reports/` | Preprocessing report, storytelling script and viva scripts (PDF) |
 | `screenshots/` | The dashboard pages |
 
